@@ -1,0 +1,22 @@
+# Ignore the local vector database directory
+/db
+
+# Ignore Python cache files
+__pycache__/
+
+# Ignore environment files
+.env
+.venv
+env/
+venv/
+
+# Ignore HuggingFace cache
+.cache/huggingface/
+
+# Ignore build artifacts
+build/
+dist/
+*.egg-info/
+
+# Ignore downloaded archives
+*.tgz
