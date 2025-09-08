@@ -10,7 +10,7 @@ DATA_PATH = "enstp_guide.txt"
 
 def get_embedding_function():
     """Initializes the embedding model."""
-    model_name = "sentence-transformers/all-MiniLM-L6-v2"
+    model_name = "sentence-transformers/all-mpnet-base-v2"
     model_kwargs = {'device': 'cpu'}
     encode_kwargs = {'normalize_embeddings': False}
     return HuggingFaceEmbeddings(
@@ -35,7 +35,7 @@ def create_and_persist_db(embeddings):
     # 2. Split the text into chunks
     text_splitter = RecursiveCharacterTextSplitter(chunk_size=1000, chunk_overlap=200)
     chunks = text_splitter.split_documents(documents)
-    print(f"쪼개다 Split document into {len(chunks)} chunks.")
+    print(f"📄 Split document into {len(chunks)} chunks.")
 
     # 3. Create and persist the vector store
     print("🧠 Creating and persisting the vector store... this may take a moment.")
