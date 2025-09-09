@@ -1,4 +1,10 @@
-langchain
-langchain-community
+streamlit
+llama-index
 sentence-transformers
 chromadb
+torch
+transformers
+# LlamaIndex integration packages
+llama-index-vector-stores-chroma
+llama-index-embeddings-huggingface
+llama-index-llms-huggingface

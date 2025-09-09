@@ -20,3 +20,6 @@ dist/
 
 # Ignore downloaded archives
 *.tgz
+
+# Ignore ChromaDB persistent storage
+chroma_db/

@@ -66,6 +66,8 @@ gree for students seeking additional specialization or research preparation
  • M´ecanique des structures (Structural Mechanics): Advanced analysis
  of structural behavior, including dynamic responses and complex loading
  conditions.
+
+Cherif Tas, [9/8/2025 9:15 PM]
 • Dynamique des Structures (Structural Dynamics): Analysis of struc
 tures under time-varying loads, including seismic considerations.
  • Dynamique des sols (Soil Dynamics): Study of soil behavior under
@@ -136,6 +138,8 @@ able Development and Territorial Planning): Integration of sustainability
  • Management des projets ou Entrepreneuriat (Project Management
  or Entrepreneurship): Skills for managing engineering projects or creating
  engineering enterprises.
+
+Cherif Tas, [9/8/2025 9:15 PM]
 4.4 Common Practical Work and Laboratories
  Both departments emphasize hands-on experience through extensive laboratory
  work:
@@ -219,6 +223,8 @@ ture design and maintenance.
  and port structures.
  • Esquisse TM (Maritime Design): Conceptual and preliminary design of
  maritime infrastructure.
+
+Cherif Tas, [9/8/2025 9:15 PM]
 • Base1, Base2 (Air Base 1 & 2): Specialized infrastructure for aviation
  facilities.
  • Esquisse Base (Air Base Design): Conceptual and preliminary design of
@@ -310,6 +316,8 @@ terials development and testing.
  • Earthquake Engineering Laboratory: Specializes in seismic perfor
 mance of structures.
  • Computational Mechanics Laboratory: Focuses on numerical mod
+
+Cherif Tas, [9/8/2025 9:15 PM]
 eling of structures and materials.
  7.1.2 DIB-Affiliated Research Facilities
  • Transportation Engineering Laboratory: Focuses on transportation
@@ -404,6 +412,8 @@ ning.
  DMS has had a slightly higher percentage of male students.
  13
 10.2 Student Organizations
+
+Cherif Tas, [9/8/2025 9:15 PM]
 Several student organizations are relevant to both departments:
  • ENSTP Civil Engineering Society: General civil engineering student
  organization
@@ -502,6 +512,8 @@ phases:
  • DMS Curriculum Trends: Greater integration of sustainability, re
 silience, and digital technologies in structural design.
  • DIB Curriculum Trends: Increased emphasis on smart infrastructure,
+
+Cherif Tas, [9/8/2025 9:15 PM]
 sustainable transportation, and integrated planning approaches.
  14 Conclusion: The Complementary Nature of
  DMS and DIB
@@ -581,6 +593,7 @@ option 2) +Tunnels2
 option 1) +Voies ferrées2 +ponts rails2
 option 2) +travaux maritimes2 +bases aériennes2
 
+Cherif Tas, [9/8/2025 9:15 PM]
 🟧 S5
 modules communs : DDSol2, Organisation de chantier ODC, calcul d'ouvrages, pathologie des Ouvrages d'Art, Droit des Travaux Publics, Développement durable et aménagement de territoire, esq pont2, entrepreneuriat ou management.
 -‌DMS : +Analyse expérimentale +calcul économique des projets +optimisation en BA +MMC approfondie +matériaux innovants.
